@@ -1,7 +1,7 @@
 {
   "week": 11,
   "season": 2026,
-  "updated": "2026-11-23T02:05:15Z",
+  "updated": "2026-11-23T08:36:59Z",
   "games": [
     {
       "id": "401873066",
@@ -142,9 +142,9 @@
       "kickoff": "2026-11-23T01:20Z",
       "home": "SF",
       "away": "MIN",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "in",
+      "homeScore": 35,
+      "awayScore": 10,
+      "status": "final",
       "venue": "Estadio Banorte",
       "neutralSite": true,
       "tbdFlex": false
