@@ -1,7 +1,7 @@
 {
   "week": 11,
   "season": 2026,
-  "updated": "2026-11-23T08:36:59Z",
+  "updated": "2026-11-26T17:55:39Z",
   "games": [
     {
       "id": "401873066",
@@ -154,9 +154,9 @@
       "kickoff": "2026-11-24T01:15Z",
       "home": "WSH",
       "away": "CIN",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 22,
+      "awayScore": 20,
+      "status": "final",
       "venue": "Northwest Stadium",
       "neutralSite": false,
       "tbdFlex": false

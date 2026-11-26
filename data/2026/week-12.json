@@ -1,16 +1,16 @@
 {
   "week": 12,
   "season": 2026,
-  "updated": "2026-07-17T10:12:56Z",
+  "updated": "2026-11-26T17:55:40Z",
   "games": [
     {
       "id": "401873079",
       "kickoff": "2026-11-26T01:00Z",
       "home": "LAR",
       "away": "GB",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 26,
+      "awayScore": 13,
+      "status": "final",
       "venue": "SoFi Stadium",
       "neutralSite": false,
       "tbdFlex": false
@@ -83,19 +83,7 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "venue": "NRG Stadium",
-      "neutralSite": false,
-      "tbdFlex": false
-    },
-    {
-      "id": "401873086",
-      "kickoff": "2026-11-29T18:00Z",
-      "home": "CLE",
-      "away": "LV",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "venue": "Huntington Bank Field",
+      "venue": "Reliant Stadium",
       "neutralSite": false,
       "tbdFlex": false
     },
@@ -137,7 +125,7 @@
     },
     {
       "id": "401873090",
-      "kickoff": "2026-11-29T21:05Z",
+      "kickoff": "2026-11-29T18:00Z",
       "home": "JAX",
       "away": "TEN",
       "homeScore": null,
@@ -145,7 +133,21 @@
       "status": "scheduled",
       "venue": "EverBank Stadium",
       "neutralSite": false,
-      "tbdFlex": false
+      "tbdFlex": false,
+      "movedFrom": "2026-11-29T21:05Z"
+    },
+    {
+      "id": "401873093",
+      "kickoff": "2026-11-29T21:05Z",
+      "home": "LAC",
+      "away": "NE",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "venue": "SoFi Stadium",
+      "neutralSite": false,
+      "tbdFlex": false,
+      "movedFrom": "2026-11-30T01:20Z"
     },
     {
       "id": "401873091",
@@ -172,16 +174,17 @@
       "tbdFlex": false
     },
     {
-      "id": "401873093",
+      "id": "401873086",
       "kickoff": "2026-11-30T01:20Z",
-      "home": "LAC",
-      "away": "NE",
+      "home": "CLE",
+      "away": "LV",
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "venue": "SoFi Stadium",
+      "venue": "Huntington Bank Field",
       "neutralSite": false,
-      "tbdFlex": false
+      "tbdFlex": false,
+      "movedFrom": "2026-11-29T18:00Z"
     },
     {
       "id": "401873094",
