@@ -1,7 +1,7 @@
 {
   "week": 12,
   "season": 2026,
-  "updated": "2026-11-26T17:55:40Z",
+  "updated": "2026-11-27T17:56:48Z",
   "games": [
     {
       "id": "401873079",
@@ -20,9 +20,9 @@
       "kickoff": "2026-11-26T18:00Z",
       "home": "DET",
       "away": "CHI",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 35,
+      "awayScore": 39,
+      "status": "final",
       "venue": "Ford Field",
       "neutralSite": false,
       "tbdFlex": false
@@ -32,9 +32,9 @@
       "kickoff": "2026-11-26T21:30Z",
       "home": "DAL",
       "away": "PHI",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 38,
+      "awayScore": 39,
+      "status": "final",
       "venue": "AT&T Stadium",
       "neutralSite": false,
       "tbdFlex": false
@@ -44,9 +44,9 @@
       "kickoff": "2026-11-27T01:20Z",
       "home": "BUF",
       "away": "KC",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 13,
+      "awayScore": 10,
+      "status": "final",
       "venue": "Highmark Stadium",
       "neutralSite": false,
       "tbdFlex": false
