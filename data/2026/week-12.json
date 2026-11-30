@@ -1,7 +1,7 @@
 {
   "week": 12,
   "season": 2026,
-  "updated": "2026-11-30T03:02:58Z",
+  "updated": "2026-11-30T09:29:52Z",
   "games": [
     {
       "id": "401873079",
@@ -178,9 +178,9 @@
       "kickoff": "2026-11-30T01:20Z",
       "home": "CLE",
       "away": "LV",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "in",
+      "homeScore": 13,
+      "awayScore": 16,
+      "status": "final",
       "venue": "Huntington Bank Field",
       "neutralSite": false,
       "tbdFlex": false,
