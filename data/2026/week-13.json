@@ -1,7 +1,7 @@
 {
   "week": 13,
   "season": 2026,
-  "updated": "2026-12-07T02:56:53Z",
+  "updated": "2026-12-07T09:29:37Z",
   "games": [
     {
       "id": "401873096",
@@ -152,9 +152,9 @@
       "kickoff": "2026-12-07T01:20Z",
       "home": "PIT",
       "away": "HOU",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "in",
+      "homeScore": 13,
+      "awayScore": 10,
+      "status": "final",
       "venue": "Acrisure Stadium",
       "neutralSite": false,
       "tbdFlex": false
