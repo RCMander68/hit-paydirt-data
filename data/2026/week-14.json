@@ -1,7 +1,7 @@
 {
   "week": 14,
   "season": 2026,
-  "updated": "2026-07-17T10:12:58Z",
+  "updated": "2026-12-11T00:46:57Z",
   "games": [
     {
       "id": "401873109",
@@ -112,6 +112,19 @@
       "tbdFlex": false
     },
     {
+      "id": "401873119",
+      "kickoff": "2026-12-13T18:00Z",
+      "home": "CIN",
+      "away": "KC",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "venue": "Paycor Stadium",
+      "neutralSite": false,
+      "tbdFlex": false,
+      "movedFrom": "2026-12-13T21:25Z"
+    },
+    {
       "id": "401873118",
       "kickoff": "2026-12-13T21:05Z",
       "home": "LV",
@@ -120,18 +133,6 @@
       "awayScore": null,
       "status": "scheduled",
       "venue": "Allegiant Stadium",
-      "neutralSite": false,
-      "tbdFlex": false
-    },
-    {
-      "id": "401873119",
-      "kickoff": "2026-12-13T21:25Z",
-      "home": "CIN",
-      "away": "KC",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "venue": "Paycor Stadium",
       "neutralSite": false,
       "tbdFlex": false
     },
