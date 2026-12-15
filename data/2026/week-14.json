@@ -1,7 +1,7 @@
 {
   "week": 14,
   "season": 2026,
-  "updated": "2026-12-14T09:47:33Z",
+  "updated": "2026-12-15T04:33:23Z",
   "games": [
     {
       "id": "401873109",
@@ -177,9 +177,9 @@
       "kickoff": "2026-12-15T01:15Z",
       "home": "JAX",
       "away": "PIT",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 27,
+      "awayScore": 9,
+      "status": "final",
       "venue": "EverBank Stadium",
       "neutralSite": false,
       "tbdFlex": false
