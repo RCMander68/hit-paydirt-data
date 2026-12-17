@@ -1,7 +1,7 @@
 {
   "week": 15,
   "season": 2026,
-  "updated": "2026-07-17T10:12:59Z",
+  "updated": "2026-12-17T14:42:11Z",
   "games": [
     {
       "id": "401873124",
@@ -107,7 +107,7 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "venue": "NRG Stadium",
+      "venue": "Reliant Stadium",
       "neutralSite": false,
       "tbdFlex": false
     },
@@ -191,7 +191,7 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "venue": "GEHA Field at Arrowhead Stadium",
+      "venue": "Arrowhead Stadium",
       "neutralSite": false,
       "tbdFlex": false
     }
