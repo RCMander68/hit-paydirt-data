@@ -1,7 +1,7 @@
 {
   "week": 16,
   "season": 2026,
-  "updated": "2026-07-17T10:13:00Z",
+  "updated": "2026-12-24T15:10:19Z",
   "games": [
     {
       "id": "401873140",
@@ -52,20 +52,8 @@
       "tbdFlex": false
     },
     {
-      "id": "401873144",
-      "kickoff": "2026-12-27T05:00Z",
-      "home": "PIT",
-      "away": "CAR",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "venue": "Acrisure Stadium",
-      "neutralSite": false,
-      "tbdFlex": true
-    },
-    {
       "id": "401873145",
-      "kickoff": "2026-12-27T05:00Z",
+      "kickoff": "2026-12-26T21:30Z",
       "home": "IND",
       "away": "CIN",
       "homeScore": null,
@@ -73,23 +61,12 @@
       "status": "scheduled",
       "venue": "Lucas Oil Stadium",
       "neutralSite": false,
-      "tbdFlex": true
-    },
-    {
-      "id": "401873146",
-      "kickoff": "2026-12-27T05:00Z",
-      "home": "ATL",
-      "away": "TB",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "venue": "Mercedes-Benz Stadium",
-      "neutralSite": false,
-      "tbdFlex": true
+      "tbdFlex": false,
+      "movedFrom": "2026-12-27T05:00Z"
     },
     {
       "id": "401873147",
-      "kickoff": "2026-12-27T05:00Z",
+      "kickoff": "2026-12-27T01:00Z",
       "home": "MIN",
       "away": "WSH",
       "homeScore": null,
@@ -97,7 +74,34 @@
       "status": "scheduled",
       "venue": "U.S. Bank Stadium",
       "neutralSite": false,
-      "tbdFlex": true
+      "tbdFlex": false,
+      "movedFrom": "2026-12-27T05:00Z"
+    },
+    {
+      "id": "401873144",
+      "kickoff": "2026-12-27T18:00Z",
+      "home": "PIT",
+      "away": "CAR",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "venue": "Acrisure Stadium",
+      "neutralSite": false,
+      "tbdFlex": false,
+      "movedFrom": "2026-12-27T05:00Z"
+    },
+    {
+      "id": "401873146",
+      "kickoff": "2026-12-27T18:00Z",
+      "home": "ATL",
+      "away": "TB",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "venue": "Mercedes-Benz Stadium",
+      "neutralSite": false,
+      "tbdFlex": false,
+      "movedFrom": "2026-12-27T05:00Z"
     },
     {
       "id": "401873148",
@@ -167,7 +171,7 @@
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
-      "venue": "GEHA Field at Arrowhead Stadium",
+      "venue": "Arrowhead Stadium",
       "neutralSite": false,
       "tbdFlex": false
     },
