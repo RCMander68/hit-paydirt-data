@@ -1,7 +1,7 @@
 {
   "week": 16,
   "season": 2026,
-  "updated": "2026-12-28T01:51:22Z",
+  "updated": "2026-12-28T07:46:15Z",
   "games": [
     {
       "id": "401873140",
@@ -180,9 +180,9 @@
       "kickoff": "2026-12-28T01:20Z",
       "home": "DAL",
       "away": "JAX",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "in",
+      "homeScore": 24,
+      "awayScore": 30,
+      "status": "final",
       "venue": "AT&T Stadium",
       "neutralSite": false,
       "tbdFlex": false
