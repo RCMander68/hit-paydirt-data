@@ -1,7 +1,7 @@
 {
   "week": 17,
   "season": 2026,
-  "updated": "2026-07-17T10:13:01Z",
+  "updated": "2026-12-29T16:06:32Z",
   "games": [
     {
       "id": "401873156",
@@ -16,44 +16,8 @@
       "tbdFlex": false
     },
     {
-      "id": "401873157",
-      "kickoff": "2027-01-03T05:00Z",
-      "home": "NE",
-      "away": "DEN",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "venue": "Gillette Stadium",
-      "neutralSite": false,
-      "tbdFlex": true
-    },
-    {
-      "id": "401873158",
-      "kickoff": "2027-01-03T05:00Z",
-      "home": "LAC",
-      "away": "KC",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "venue": "SoFi Stadium",
-      "neutralSite": false,
-      "tbdFlex": true
-    },
-    {
-      "id": "401873159",
-      "kickoff": "2027-01-03T05:00Z",
-      "home": "TB",
-      "away": "LAR",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
-      "venue": "Raymond James Stadium",
-      "neutralSite": false,
-      "tbdFlex": true
-    },
-    {
       "id": "401873160",
-      "kickoff": "2027-01-03T05:00Z",
+      "kickoff": "2027-01-02T21:30Z",
       "home": "JAX",
       "away": "WSH",
       "homeScore": null,
@@ -61,7 +25,34 @@
       "status": "scheduled",
       "venue": "EverBank Stadium",
       "neutralSite": false,
-      "tbdFlex": true
+      "tbdFlex": false,
+      "movedFrom": "2027-01-03T05:00Z"
+    },
+    {
+      "id": "401873158",
+      "kickoff": "2027-01-03T01:00Z",
+      "home": "LAC",
+      "away": "KC",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "venue": "SoFi Stadium",
+      "neutralSite": false,
+      "tbdFlex": false,
+      "movedFrom": "2027-01-03T05:00Z"
+    },
+    {
+      "id": "401873159",
+      "kickoff": "2027-01-03T18:00Z",
+      "home": "TB",
+      "away": "LAR",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "venue": "Raymond James Stadium",
+      "neutralSite": false,
+      "tbdFlex": false,
+      "movedFrom": "2027-01-03T05:00Z"
     },
     {
       "id": "401873161",
@@ -173,7 +164,7 @@
     },
     {
       "id": "401873170",
-      "kickoff": "2027-01-04T01:20Z",
+      "kickoff": "2027-01-03T21:25Z",
       "home": "SF",
       "away": "PHI",
       "homeScore": null,
@@ -181,7 +172,21 @@
       "status": "scheduled",
       "venue": "Levi's Stadium",
       "neutralSite": false,
-      "tbdFlex": false
+      "tbdFlex": false,
+      "movedFrom": "2027-01-04T01:20Z"
+    },
+    {
+      "id": "401873157",
+      "kickoff": "2027-01-04T01:20Z",
+      "home": "NE",
+      "away": "DEN",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "venue": "Gillette Stadium",
+      "neutralSite": false,
+      "tbdFlex": false,
+      "movedFrom": "2027-01-03T05:00Z"
     },
     {
       "id": "401873171",
