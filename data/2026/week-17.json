@@ -1,16 +1,16 @@
 {
   "week": 17,
   "season": 2026,
-  "updated": "2026-12-29T16:06:32Z",
+  "updated": "2027-01-01T16:28:39Z",
   "games": [
     {
       "id": "401873156",
       "kickoff": "2027-01-01T01:15Z",
       "home": "CIN",
       "away": "BAL",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 37,
+      "awayScore": 30,
+      "status": "final",
       "venue": "Paycor Stadium",
       "neutralSite": false,
       "tbdFlex": false
